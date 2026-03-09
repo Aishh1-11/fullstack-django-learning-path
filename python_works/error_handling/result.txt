@@ -1,0 +1,3 @@
+maximum number =775
+minimum number = 4
+sum of numbers = 4739

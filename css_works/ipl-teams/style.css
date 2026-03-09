@@ -1,0 +1,18 @@
+.border{
+    border: black 2px solid;
+    
+    
+}
+.card{
+    width: 400px;
+    border-radius: 7px;
+    
+}
+
+.bg-warning{
+    background-color: lightgoldenrodyellow;
+}
+
+.bg-primary{
+    background-color: aquamarine;
+}

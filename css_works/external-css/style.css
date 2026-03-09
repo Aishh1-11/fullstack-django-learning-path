@@ -1,0 +1,17 @@
+body{
+    background-color: blueviolet;
+}
+
+h1{
+    color: beige;
+    text-align: center;
+}
+h2{
+    color: aqua;
+    text-align: center;
+}
+h3{
+    color: green;
+    text-align: end;
+
+}

@@ -1,0 +1,20 @@
+.container{
+    border:black 2px solid;
+    width:80%;
+    height:90vh;
+    border-radius: 7px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.box{
+    border: black 2px solid;
+    width:400px;
+    height:500px;
+    border-radius: 7px;
+    margin-left: 200px;
+    margin-top:50px;
+
+}
+h3{
+    text-align: center;
+}

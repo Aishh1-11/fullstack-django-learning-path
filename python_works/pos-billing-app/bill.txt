@@ -1,0 +1,4 @@
+name 	 qty 	 price 	 
+uzhunuvada	4	60
+parippuvada	3	45
+bananafry	6	108

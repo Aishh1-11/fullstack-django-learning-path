@@ -1,0 +1,4 @@
+
+text = "apple"
+
+print(text)

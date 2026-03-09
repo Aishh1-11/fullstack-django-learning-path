@@ -1,0 +1,74 @@
+------------------------------
+
+## Object oriented programmimg
+
+--------------------------------
+
+oop is a programming paradigm ( style of cosing) that allows us to bring real world entities in to programming by using classes and objects
+
+**\*** class:Blue_print,, plan , design pattern , templates **\***
+
+**\*** Objects: Real world entities **\*\***
+
+---
+
+in python
+
+class bottle:
+
+       #attributes
+       #methods
+       color: str
+       shape: str
+
+
+
+       def open()
+       def close()
+       def fill()
+
+
+blue_bottle = bottle()
+
+red_bottel = bottle()
+
+
+blue_bottle.fill()
+blue_bottle.close()
+
+red_bottel.open()
+
+
+--------------------------------
+           Bike
+---------------------------------
+
+
+class bike:
+      
+      color:str
+      cc:str
+      brand:str
+      price: int
+
+      def start():
+
+      def accelerate():
+
+      def break():
+
+      def stop():
+
+
+
+anuragh_bike_object1 = bike
+
+badusha_bike_object2 = bike
+
+
+anuragh_bike_object1.start()
+
+badusha_bike_object2.accelerate()
+
+----------------------------------------------------------------------------------------------------
+

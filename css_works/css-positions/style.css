@@ -1,0 +1,51 @@
+.container{
+    border: black solid 2px;
+    width: 60%;
+    height: 600px;
+    background-color:blueviolet;
+
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    margin-top: 200px;
+    box-shadow: 10px 10px 15px green;
+}
+
+.child{
+    top: 0%;
+    right: 50%;
+    position: absolute;
+
+    border: 2px black solid;
+    background-color:palegreen;
+    width: 200px;
+    height: 200px;
+   transform: translate(50%,-50%);
+   box-shadow: 10px 10px 15px red;
+
+}
+.fixed-box{
+   position: fixed;
+   left: 80%;
+   top: 10%;
+    border: 5px black solid;
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    box-shadow: 10px 10px 15px blueviolet;
+
+}
+.sticky{
+    width: 80%;
+    height: 40px;
+    background: yellow;
+    margin-left: auto;
+    margin-right: auto;
+    position: sticky;
+    top: 0%;
+    box-shadow: 10px 10px 15px blueviolet;
+}
+
+h1{
+    text-shadow: 15px 15px 15px blueviolet;
+}

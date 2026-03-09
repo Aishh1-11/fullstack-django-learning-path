@@ -1,0 +1,10 @@
+[
+    {"rollno":"1","name":"jhon","department":"cs","pass_out":2027},
+    {"rollno":"2","name":"bob","department":"cs","pass_out":2025},
+    {"rollno":"3","name":"ram","department":"eee","pass_out":2026},
+    {"rollno":"4","name":"hari","department":"ece","pass_out":2025},
+    {"rollno":"5","name":"manu","department":"cs","pass_out":2025},
+    {"rollno":"6","name":"abdul","department":"civil","pass_out":2026},
+    {"rollno":"7","name":"neha","department":"eee","pass_out":2025}
+
+]
